@@ -67,8 +67,8 @@ Conclusão: 2026
 
 ##  Idiomas
 
-- 🇧🇷 Português — Nativo
-- 🇺🇸 Inglês — Avançado
+- BR Português — Nativo
+- US Inglês — Avançado
 - Libras — Intermediário
 
 ---
